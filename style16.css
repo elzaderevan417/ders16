@@ -1,0 +1,39 @@
+body {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+  height: 100vh;
+}
+
+.container {
+  background-color: antiquewhite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+}
+
+.card1 {
+  height: 100%;
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  border: 4px solid rgb(41, 30, 199);
+  border-radius: 5%;
+}
+
+.card1up {
+  height: 100%;
+  width: 170%;
+  border-radius: 10%;
+}
+
+.card1down {
+  height: 100vh;
+  width: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
